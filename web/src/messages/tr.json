@@ -9,6 +9,8 @@
     "members": "Üyeler",
     "signIn": "Oturum açma",
     "apiTokens": "API anahtarları",
+    "auditLog": "Denetim kaydı",
+    "backups": "Yedekler",
     "account": "Hesap"
   },
   "search": {
@@ -462,6 +464,10 @@
     "signinDetail": "İnsanların nasıl oturum açtığı: parolalar ve OIDC üzerinden kimlik sağlayıcılar.",
     "tokens": "API anahtarları",
     "tokensDetail": "Betikler ve diğer ürünler için, her biri tek bir rol ve bitiş tarihiyle anahtarlar. Audience'ın yanıtları silmek için yönetici anahtarı gerekir.",
+    "audit-log": "Denetim kaydı",
+    "audit-logDetail": "Kim ne yaptı ve ne reddedildi.",
+    "backups": "Yedekler",
+    "backupsDetail": "Bu ürünün veritabanı kopyaları ve geri yükleme.",
     "adminsOnly": "Bunu yalnızca yöneticiler görür",
     "askAnAdmin": "Forms'un bir yöneticisine sorun.",
     "signOut": "Oturumu kapat"

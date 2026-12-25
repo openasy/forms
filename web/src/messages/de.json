@@ -9,6 +9,8 @@
     "members": "Mitglieder",
     "signIn": "Anmeldung",
     "apiTokens": "API-Token",
+    "auditLog": "Audit-Protokoll",
+    "backups": "Sicherungen",
     "account": "Konto"
   },
   "search": {
@@ -462,6 +464,10 @@
     "signinDetail": "Wie man sich anmeldet: Passwörter und Identitätsanbieter über OIDC.",
     "tokens": "API-Token",
     "tokensDetail": "Token für Skripte und andere Produkte, jedes mit einer Rolle und einem Ablaufdatum. Audience braucht ein Admin-Token, um Antworten zu löschen.",
+    "audit-log": "Audit-Protokoll",
+    "audit-logDetail": "Wer was getan hat und was abgelehnt wurde.",
+    "backups": "Sicherungen",
+    "backupsDetail": "Kopien der Datenbank dieses Produkts und wie man eine wiederherstellt.",
     "adminsOnly": "Nur Admins sehen das",
     "askAnAdmin": "Fragen Sie einen Admin von Forms.",
     "signOut": "Abmelden"
